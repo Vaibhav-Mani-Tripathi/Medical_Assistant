@@ -68,5 +68,5 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 ## Contact
 
-- Your Name - [kalyanmurapaka274@gmail.com](mailto:vaibhavrmt@gmail.com)
+- Your Name - [vaibhavrmt@gmail.com](mailto:vaibhavrmt@gmail.com)
 - 
