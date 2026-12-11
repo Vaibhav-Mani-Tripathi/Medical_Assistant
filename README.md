@@ -68,5 +68,4 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 
 ## Contact
 
-- Your Name - [vaibhavrmt@gmail.com](mailto:vaibhavrmt@gmail.com)
-- 
+Name - [vaibhavrmt@gmail.com](mailto:vaibhavrmt@gmail.com)
